@@ -1,0 +1,7 @@
+# Versions taken back. See README.md, "Revocation and appeal".
+#
+# [[revoked]]
+# id = "account.name"
+# version = "1.2.3"        # optional: every version when left out
+# reason = "malicious"     # holds the app; any other reason warns
+# note = "What was found."
