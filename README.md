@@ -6,12 +6,15 @@ installs from. It holds no packages and no code: one index file per app,
 naming for each version the repository it is in, the commit, and the
 SHA-256 of the package made there.
 
-To read it, with a Dreamer newer than 0.24.0:
+Dreamer from 0.25.0 reads it without being told to:
 
 ```sh
-dream app repo registry https://github.com/probablyrobot/dreamer-registry
+dream app repo update
 dream app search
 ```
+
+`dream app repo registry none` stops reading it, and
+`dream app repo registry default` reads it again.
 
 ## What a listing means
 
