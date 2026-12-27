@@ -1,0 +1,18 @@
+id = "probablyrobot.train-probe"
+tier = "listed"
+title = "train-probe"
+description = ""
+kind = "process"
+capabilities = ["process", "daemon.version"]
+
+[owner]
+host = "github.com"
+account = "probablyrobot"
+account_id = 205915094
+
+[[versions]]
+version = "0.2.1"
+source = "https://github.com/probablyrobot/dreamer-apps"
+path = "train-probe"
+commit = "c9c666ed36d1f922cf80248f9df97f467c90e3cb"
+sha256 = "87f5da171454f7a01e180ac55a6d73c98ca35e917c6e5883fb6532caf4e4ec61"
