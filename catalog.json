@@ -1,5 +1,133 @@
 {
   "format": 1,
-  "apps": [],
+  "apps": [
+    {
+      "id": "probablyrobot.fx-news",
+      "tier": "listed",
+      "title": "FX news",
+      "description": "",
+      "kind": "process",
+      "capabilities": [
+        "process"
+      ],
+      "owner": {
+        "host": "github.com",
+        "account": "probablyrobot",
+        "account_id": 205915094
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "source": "https://github.com/probablyrobot/dreamer-apps",
+          "path": "fx-news",
+          "commit": "c9c666ed36d1f922cf80248f9df97f467c90e3cb",
+          "sha256": "79aae97f4424f8cc83c47563276114c0f6916fa32c1a9dfd20b54779547cd5fe"
+        }
+      ]
+    },
+    {
+      "id": "probablyrobot.fx",
+      "tier": "listed",
+      "title": "FX",
+      "description": "",
+      "kind": "process",
+      "capabilities": [
+        "process"
+      ],
+      "owner": {
+        "host": "github.com",
+        "account": "probablyrobot",
+        "account_id": 205915094
+      },
+      "versions": [
+        {
+          "version": "0.3.1",
+          "source": "https://github.com/probablyrobot/dreamer-apps",
+          "path": "fx",
+          "commit": "c9c666ed36d1f922cf80248f9df97f467c90e3cb",
+          "sha256": "076be324ba06cf3f263c483519efa56c39da3b8e35b67ed69a1eb07086521635"
+        }
+      ]
+    },
+    {
+      "id": "probablyrobot.gpu",
+      "tier": "listed",
+      "title": "GPU",
+      "description": "",
+      "kind": "process",
+      "capabilities": [
+        "process",
+        "daemon.version"
+      ],
+      "owner": {
+        "host": "github.com",
+        "account": "probablyrobot",
+        "account_id": 205915094
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "source": "https://github.com/probablyrobot/dreamer-apps",
+          "path": "gpu",
+          "commit": "c9c666ed36d1f922cf80248f9df97f467c90e3cb",
+          "sha256": "ef16b294c382931cfa38ffefeb0055f32bc99b479e4290caa260a2c354de7529"
+        }
+      ]
+    },
+    {
+      "id": "probablyrobot.sidebar",
+      "tier": "listed",
+      "title": "Sidebar",
+      "description": "",
+      "kind": "process",
+      "capabilities": [
+        "process",
+        "agents.runs",
+        "agents.notifications",
+        "approvals.list",
+        "system.usage",
+        "all_panes"
+      ],
+      "owner": {
+        "host": "github.com",
+        "account": "probablyrobot",
+        "account_id": 205915094
+      },
+      "versions": [
+        {
+          "version": "0.15.2",
+          "source": "https://github.com/probablyrobot/dreamer-apps",
+          "path": "sidebar",
+          "commit": "c9c666ed36d1f922cf80248f9df97f467c90e3cb",
+          "sha256": "1322c79472872ef1eb0313ddb2f58fd7c812c42469199494a193ea7aaa0b692e"
+        }
+      ]
+    },
+    {
+      "id": "probablyrobot.train-probe",
+      "tier": "listed",
+      "title": "train-probe",
+      "description": "",
+      "kind": "process",
+      "capabilities": [
+        "process",
+        "daemon.version"
+      ],
+      "owner": {
+        "host": "github.com",
+        "account": "probablyrobot",
+        "account_id": 205915094
+      },
+      "versions": [
+        {
+          "version": "0.2.1",
+          "source": "https://github.com/probablyrobot/dreamer-apps",
+          "path": "train-probe",
+          "commit": "c9c666ed36d1f922cf80248f9df97f467c90e3cb",
+          "sha256": "87f5da171454f7a01e180ac55a6d73c98ca35e917c6e5883fb6532caf4e4ec61"
+        }
+      ]
+    }
+  ],
   "revoked": []
 }
