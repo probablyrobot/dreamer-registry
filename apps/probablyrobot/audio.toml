@@ -1,0 +1,18 @@
+id = "probablyrobot.audio"
+tier = "listed"
+title = "Audio Workbench"
+description = "The way into dreamer-audio, the analog electronics workbench: whether daudio is installed, whether its backend runs, the projects, and one button that opens the workbench"
+kind = "script"
+capabilities = ["terminal.run", "grants.current"]
+
+[owner]
+host = "github.com"
+account = "probablyrobot"
+account_id = 205915094
+
+[[versions]]
+version = "0.2.0"
+source = "https://github.com/probablyrobot/dreamer-audio"
+path = "dreamer-app"
+commit = "f2e5cd6dc55f6264796d3e22bcb1c410d8e934e7"
+sha256 = "7be982f30882d8d67a459bd5f9198da699a23fb0a41ff2cce02b10dba01aa234"
