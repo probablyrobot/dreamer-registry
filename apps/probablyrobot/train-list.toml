@@ -1,0 +1,18 @@
+id = "probablyrobot.train-list"
+tier = "listed"
+title = "Training runs"
+description = ""
+kind = "process"
+capabilities = ["process", "daemon.version"]
+
+[owner]
+host = "github.com"
+account = "probablyrobot"
+account_id = 205915094
+
+[[versions]]
+version = "0.1.0"
+source = "https://github.com/probablyrobot/dreamer-apps"
+path = "train-list"
+commit = "5cc091979eb7b1c14ba4b71fbeae98cb4f6a7de2"
+sha256 = "57dcfe3c8dc8abb4550b7bce03dacfdc16794a5e8618e0638d6f93aa68251800"
